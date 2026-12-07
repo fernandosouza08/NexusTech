@@ -69,3 +69,17 @@
   .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s}
   .reveal.on{opacity:1;transform:none}
   @media(max-width:720px){.nav nav{display:none}.hero{padding-top:132px}}
+
+section[id]{scroll-margin-top:92px}
+.sobre-extra{margin-top:16px}
+@media(max-width:720px){
+  .nav{padding:10px 0}
+  .brand{font-size:.85rem;letter-spacing:.08em}
+  .brand img{width:36px;height:36px}
+  .nav .btn{padding:8px 14px;font-size:.85rem}
+}
+@media(prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  .hero img.logo{animation:none}
+  html{scroll-behavior:auto}
+}
