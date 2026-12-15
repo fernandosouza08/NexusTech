@@ -85,3 +85,12 @@ section[id]{scroll-margin-top:92px}
 }
 
 a:focus-visible,button:focus-visible{outline:3px solid #38e1ff;outline-offset:3px}
+/* Formulário de orçamento */
+.form-orcamento{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:720px;margin:28px auto 24px;text-align:left}
+.form-orcamento label{display:flex;flex-direction:column;gap:8px;font-weight:600;color:var(--text)}
+.form-orcamento label.full{grid-column:1/-1}
+.form-orcamento input,.form-orcamento textarea{width:100%;padding:13px 16px;border-radius:14px;border:1px solid var(--line);background:rgba(4,8,28,.55);color:var(--text);font:inherit;outline:none}
+.form-orcamento input:focus,.form-orcamento textarea:focus{border-color:var(--cyan);box-shadow:0 0 0 3px rgba(45,212,255,.18)}
+.form-orcamento textarea{resize:vertical}
+.form-orcamento button{grid-column:1/-1;justify-content:center;font:inherit}
+@media(max-width:640px){.form-orcamento{grid-template-columns:1fr}}
